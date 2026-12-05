@@ -1,0 +1,38 @@
+{
+    "auxiliary_fan": "1",
+    "bed_custom_model": "/home/trans/Downloads/350 Model/Trident_JUNE_350_Printer_Bed_Mould.stl",
+    "bed_custom_texture": "/home/trans/Documents/saboorplate.svg",
+    "bed_exclude_area": [
+        "0x345",
+        "10x345",
+        "10x350",
+        "0x350",
+        "0x0",
+        "30x0",
+        "30x50",
+        "0x50",
+        "330x0",
+        "350x0",
+        "330x50",
+        "330x50",
+        "330x0",
+        "0x20"
+    ],
+    "from": "User",
+    "inherits": "Voron Trident 350 0.6 nozzle",
+    "is_custom_defined": "0",
+    "machine_max_acceleration_x": [
+        "18000",
+        "20000"
+    ],
+    "machine_max_acceleration_y": [
+        "18000",
+        "20000"
+    ],
+    "machine_start_gcode": "PRINT_START EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single] CHAMBER=[chamber_temperature]\n",
+    "name": "Saboor Trident 350 0.6 nozzle",
+    "print_host": "trident",
+    "printable_height": "220",
+    "printer_settings_id": "Saboor Trident 350 0.6 nozzle",
+    "version": "2.3.0.3"
+}
